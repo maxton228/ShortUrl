@@ -1,0 +1,70 @@
+﻿@page
+@model UrlShortener.Pages.AboutModel
+@{
+    Layout = null;
+    ViewData["Title"] = "About";
+}
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShortURL - About</title>
+
+    <link rel="stylesheet" href="~/css/About.css" />
+</head>
+<body>
+
+    <nav class="header">
+        <a href="/" class="logo">
+            ⚡ ShortURL
+        </a>
+
+        <div class="nav-buttons">
+            <a href="/" class="btn btn-back">
+                ⬅ Back
+            </a>
+
+            @if (User.Identity.IsAuthenticated)
+            {
+                <span style="color: #94a3b8; margin-left: 10px;">
+                    Hi, <strong style="color: white;">@User.Identity.Name</strong>
+                </span>
+            }
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>About ShortUrl</h1>
+
+        <div class="content-card">
+            @Model.CurrentContent
+        </div>
+
+        @if (Model.IsAdminMode)
+        {
+            <div class="admin-panel">
+                <h3 class="admin-title">Editing mode</h3>
+
+                <form method="post">
+                    @if (!string.IsNullOrEmpty(Model.Message))
+                    {
+                        <div class="alert-success">
+                            @Model.Message
+                        </div>
+                    }
+
+                    <label style="display:block; margin-bottom: 8px; color: #cbd5e1;">Page text:</label>
+                    <textarea name="NewContent" rows="10">@Model.CurrentContent</textarea>
+
+                    <button type="submit" class="btn btn-primary">
+                        Save
+                    </button>
+                </form>
+            </div>
+        }
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Remove="wwwroot\favicon.ico" />
+    <Content Remove="wwwroot\index.html" />
+    <Content Remove="wwwroot\logo192.png" />
+    <Content Remove="wwwroot\logo512.png" />
+    <Content Remove="wwwroot\robots.txt" />
+    <Content Remove="wwwroot\static\css\main.517761b8.css" />
+    <Content Remove="wwwroot\static\css\main.517761b8.css.map" />
+    <Content Remove="wwwroot\static\js\453.15f01499.chunk.js" />
+    <Content Remove="wwwroot\static\js\453.15f01499.chunk.js.map" />
+    <Content Remove="wwwroot\static\js\main.33001238.js" />
+    <Content Remove="wwwroot\static\js\main.33001238.js.LICENSE.txt" />
+    <Content Remove="wwwroot\static\js\main.33001238.js.map" />
+    <Content Remove="wwwroot\static\js\main.3564b4ad.js" />
+    <Content Remove="wwwroot\static\js\main.3564b4ad.js.LICENSE.txt" />
+    <Content Remove="wwwroot\static\js\main.3564b4ad.js.map" />
+    <Content Remove="wwwroot\static\js\main.3adc6beb.js" />
+    <Content Remove="wwwroot\static\js\main.3adc6beb.js.LICENSE.txt" />
+    <Content Remove="wwwroot\static\js\main.3adc6beb.js.map" />
+    <Content Remove="wwwroot\static\js\main.8959d503.js" />
+    <Content Remove="wwwroot\static\js\main.8959d503.js.LICENSE.txt" />
+    <Content Remove="wwwroot\static\js\main.8959d503.js.map" />
+    <Content Remove="wwwroot\static\js\main.e88d408f.js" />
+    <Content Remove="wwwroot\static\js\main.e88d408f.js.LICENSE.txt" />
+    <Content Remove="wwwroot\static\js\main.e88d408f.js.map" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="wwwroot\css\About.css" />
+    <None Include="wwwroot\favicon.ico" />
+    <None Include="wwwroot\index.html" />
+    <None Include="wwwroot\logo192.png" />
+    <None Include="wwwroot\logo512.png" />
+    <None Include="wwwroot\robots.txt" />
+    <None Include="wwwroot\static\css\main.517761b8.css" />
+    <None Include="wwwroot\static\css\main.517761b8.css.map" />
+    <None Include="wwwroot\static\css\main.f855e6bc.css" />
+    <None Include="wwwroot\static\css\main.f855e6bc.css.map" />
+    <None Include="wwwroot\static\js\453.15f01499.chunk.js" />
+    <None Include="wwwroot\static\js\453.15f01499.chunk.js.map" />
+    <None Include="wwwroot\static\js\main.33001238.js" />
+    <None Include="wwwroot\static\js\main.33001238.js.LICENSE.txt" />
+    <None Include="wwwroot\static\js\main.33001238.js.map" />
+    <None Include="wwwroot\static\js\main.3564b4ad.js" />
+    <None Include="wwwroot\static\js\main.3564b4ad.js.LICENSE.txt" />
+    <None Include="wwwroot\static\js\main.3564b4ad.js.map" />
+    <None Include="wwwroot\static\js\main.3adc6beb.js" />
+    <None Include="wwwroot\static\js\main.3adc6beb.js.LICENSE.txt" />
+    <None Include="wwwroot\static\js\main.3adc6beb.js.map" />
+    <None Include="wwwroot\static\js\main.8959d503.js" />
+    <None Include="wwwroot\static\js\main.8959d503.js.LICENSE.txt" />
+    <None Include="wwwroot\static\js\main.8959d503.js.map" />
+    <None Include="wwwroot\static\js\main.cdeb5c1f.js" />
+    <None Include="wwwroot\static\js\main.cdeb5c1f.js.LICENSE.txt" />
+    <None Include="wwwroot\static\js\main.cdeb5c1f.js.map" />
+    <None Include="wwwroot\static\js\main.e88d408f.js" />
+    <None Include="wwwroot\static\js\main.e88d408f.js.LICENSE.txt" />
+    <None Include="wwwroot\static\js\main.e88d408f.js.map" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BCrypt.Net-Next" Version="4.0.3" />
+    <PackageReference Include="Microsoft.AspNetCore.SpaProxy" Version="10.0.3" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" Version="10.0.3" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.3" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="10.0.3">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.1.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="ClientApp\build\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Update="wwwroot\asset-manifest.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Update="wwwroot\manifest.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+</Project>

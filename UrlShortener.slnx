@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../UrlShortener.Tests/UrlShortenerTests.csproj" Id="ec43ea50-188f-4ffe-bc1b-76a18b4f069c" />
+  <Project Path="UrlShortener.csproj" />
+</Solution>
