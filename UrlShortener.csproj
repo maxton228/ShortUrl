@@ -31,6 +31,9 @@
     <Content Remove="wwwroot\static\js\main.e88d408f.js" />
     <Content Remove="wwwroot\static\js\main.e88d408f.js.LICENSE.txt" />
     <Content Remove="wwwroot\static\js\main.e88d408f.js.map" />
+    <Content Remove="wwwroot\static\js\main.ffd67fb5.js" />
+    <Content Remove="wwwroot\static\js\main.ffd67fb5.js.LICENSE.txt" />
+    <Content Remove="wwwroot\static\js\main.ffd67fb5.js.map" />
   </ItemGroup>
 
   <ItemGroup>
@@ -64,6 +67,9 @@
     <None Include="wwwroot\static\js\main.e88d408f.js" />
     <None Include="wwwroot\static\js\main.e88d408f.js.LICENSE.txt" />
     <None Include="wwwroot\static\js\main.e88d408f.js.map" />
+    <None Include="wwwroot\static\js\main.ffd67fb5.js" />
+    <None Include="wwwroot\static\js\main.ffd67fb5.js.LICENSE.txt" />
+    <None Include="wwwroot\static\js\main.ffd67fb5.js.map" />
   </ItemGroup>
 
   <ItemGroup>
